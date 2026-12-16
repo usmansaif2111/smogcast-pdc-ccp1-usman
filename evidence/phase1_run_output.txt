@@ -1,0 +1,37 @@
+Command: ./smogcast_serial 200 1000
+Compiler: g++ -O3 -std=c++17
+Repetitions: 3
+
+SmogCast Serial Baseline
+Grid: 200 x 200
+Time steps: 1000
+Diffusion coefficient: 0.200000
+Boundary concentration: 40.000000
+Final mean concentration: 47.135940
+Final maximum concentration: 73.838149
+Checksum: 1885437.596287
+Simulation time (seconds): 0.064623
+
+--- Repeat ---
+SmogCast Serial Baseline
+Grid: 200 x 200
+Time steps: 1000
+Diffusion coefficient: 0.200000
+Boundary concentration: 40.000000
+Final mean concentration: 47.135940
+Final maximum concentration: 73.838149
+Checksum: 1885437.596287
+Simulation time (seconds): 0.036609
+
+--- Repeat ---
+SmogCast Serial Baseline
+Grid: 200 x 200
+Time steps: 1000
+Diffusion coefficient: 0.200000
+Boundary concentration: 40.000000
+Final mean concentration: 47.135940
+Final maximum concentration: 73.838149
+Checksum: 1885437.596287
+Simulation time (seconds): 0.055128
+
+Median simulation time (s): 0.055128
