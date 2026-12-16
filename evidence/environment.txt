@@ -1,4 +1,4 @@
-Platform: Linux-6.18.64-x86_64-with-glibc2.41
-Processor: 
+Platform: Linux
+Processor: Not recorded
 Python: 3.13.5
 Compiler: g++ -O3 -std=c++17
